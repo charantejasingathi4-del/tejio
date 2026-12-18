@@ -6,8 +6,8 @@ import Link from "next/link";
 import { createBrowserClient } from "@supabase/ssr";
 
 function supabase() {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL || process.env.SUPABASE_URL;
+  const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || process.env.SUPABASE_PUBLISHABLE_KEY;
   return url && key ? createBrowserClient(url, key) : null;
 }
 
@@ -25,7 +25,7 @@ export default function LoginPage() {
     setMessage("");
     const client = supabase();
     if (!client) {
-      setMessage("Secure sign-in is not connected yet. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY in Vercel → Project Settings → Environment Variables, then redeploy.");
+      setMessage("Secure sign-in is not connected yet. Add SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY (or the NEXT_PUBLIC_ equivalents) in Vercel → Project Settings → Environment Variables, then redeploy.");
       return;
     }
     setBusy(true);
