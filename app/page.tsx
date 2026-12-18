@@ -40,7 +40,7 @@ export default function Home() {
             <a href="#learning" onClick={() => setMenuOpen(false)}>Learning paths</a>
             <a href="#about" onClick={() => setMenuOpen(false)}>Our vision</a>
           </div>
-          <a className="nav-cta" href="#get-started">Get early access <span>↗</span></a>
+          <a className="nav-cta" href="/login">Get started <span>↗</span></a>
         </nav>
       </header>
 
@@ -50,7 +50,7 @@ export default function Home() {
           <h1>Make your next<br />big thing <span className="gradient-text">happen.</span></h1>
           <p className="hero-sub">A little curiosity can change everything. Learn with an AI companion that helps you understand more, build real skills and move forward with confidence.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#get-started">Start your journey <span>↗</span></a>
+            <a className="button button-primary" href="/login">Start your journey <span>↗</span></a>
             <a className="text-link" href="#experience"><span className="play-icon">▶</span> Explore the experience</a>
           </div>
           <div className="hero-proof"><div className="avatar-stack"><span>✦</span><span>◉</span><span>⌘</span></div><span>Built for curious minds<br /><strong>Every step counts.</strong></span></div>
