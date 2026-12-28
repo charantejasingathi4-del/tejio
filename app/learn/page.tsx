@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AppShell } from "@/components/app-shell";
+import { AppShell } from "../../components/app-shell";
 const paths = [
 { title:"Programming foundations", level:"BEGINNER", duration:"Start here", detail:"Variables, conditions, loops, functions, problem solving and clean code.", topics:["Programming basics","Functions and data structures","Debugging and problem solving"] },
 { title:"AI & Machine Learning", level:"BEGINNER → INTERMEDIATE", duration:"Build understanding", detail:"Learn data, machine learning concepts, model evaluation and practical workflows.", topics:["Python for data","ML fundamentals","Model evaluation and projects"] },
