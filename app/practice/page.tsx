@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { AppShell } from "@/components/app-shell";
+import { AppShell } from "../../components/app-shell";
 const questions = [
 {q:"Which Python data type stores key-value pairs?",o:["List","Tuple","Dictionary","Set"],a:2,e:"A dictionary stores data as key-value pairs."},
 {q:"Which SQL command is used to retrieve records?",o:["INSERT","SELECT","UPDATE","DELETE"],a:1,e:"SELECT retrieves data from one or more database tables."},
