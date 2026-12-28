@@ -40,7 +40,9 @@ export default function LoginPage() {
       } else {
         const { error } = await client.auth.signInWithPassword({ email, password });
         if (error) throw error;
-        router.replace("/dashboard");
+        const requested = new URLSearchParams(window.location.search).get("next");
+        const destination = requested?.startsWith("/") && !requested.startsWith("//") ? requested : "/dashboard";
+        router.replace(destination);
         router.refresh();
       }
     } catch (err) {
