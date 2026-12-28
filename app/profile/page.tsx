@@ -1,7 +1,7 @@
 "use client";
 import { useEffect, useState } from "react";
 import { createBrowserClient } from "@supabase/ssr";
-import { AppShell } from "@/components/app-shell";
+import { AppShell } from "../../components/app-shell";
 export default function ProfilePage(){
  const [name,setName]=useState("");const [email,setEmail]=useState("");const [status,setStatus]=useState("");const [busy,setBusy]=useState(false);
  useEffect(()=>{const u=process.env.NEXT_PUBLIC_SUPABASE_URL,k=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;if(!u||!k)return;createBrowserClient(u,k).auth.getUser().then(({data})=>{if(data.user){setEmail(data.user.email||"");setName(data.user.user_metadata?.full_name||"");}})},[]);
