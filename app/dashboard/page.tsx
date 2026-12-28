@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AppShell } from "@/components/app-shell";
+import { AppShell } from "../../components/app-shell";
 
 const actions = [
   { href: "/tutor", icon: "✦", title: "Ask your AI tutor", text: "Understand difficult concepts with step-by-step help.", tone: "lavender" },
